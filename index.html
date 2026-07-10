@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sky Knight Rush</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-shell">
+        <header class="topbar">
+            <div>
+                <p class="eyebrow">Infinite Platformer</p>
+                <h1>Sky Knight Rush</h1>
+            </div>
+            <div class="hud">
+                <div class="hud-card">
+                    <span class="label">Score</span>
+                    <strong id="score">0</strong>
+                </div>
+                <div class="hud-card">
+                    <span class="label">Coins</span>
+                    <strong id="coins">0</strong>
+                </div>
+                <div class="hud-card">
+                    <span class="label">Hearts</span>
+                    <strong id="hearts">3</strong>
+                </div>
+            </div>
+        </header>
+
+        <main class="game-frame">
+            <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+            <section id="overlay" class="overlay">
+                <div class="panel">
+                    <p class="eyebrow">Arcade Run</p>
+                    <h2 id="overlay-title">Sky Knight Rush</h2>
+                    <p id="overlay-text">
+                        Leap across endless floating platforms, stomp slimes, grab coins, and survive as long as you can.
+                    </p>
+                    <div class="actions">
+                        <button id="start-btn">Start Run</button>
+                        <button id="mute-btn" class="secondary">Music: On</button>
+                    </div>
+                    <p class="hint">Jump with <kbd>Space</kbd>, <kbd>W</kbd>, <kbd>↑</kbd>, or click/tap.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <audio id="bg-music" src="time_for_adventure.mp3" loop preload="auto"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
